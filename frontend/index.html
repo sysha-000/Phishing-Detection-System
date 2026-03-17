@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SyberShield AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SyberShield AI</h1>
+  <nav>
+    <button onclick="showScreen('home')">Home</button>
+    <button onclick="showScreen('learn')">Learn</button>
+    <button onclick="showScreen('train')">Train</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="screen active" id="home">
+
+  <div class="hero">
+    <div class="hero-content">
+      <h2>SyberShield AI</h2>
+      <p>Stay one step ahead of scams — protect, detect, and learn!</p>
+      <button onclick="document.getElementById('chatMsg').focus()">Scan Message</button>
+      <button onclick="showScreen('learn')">Learn</button>
+      <button onclick="showScreen('train')">Train</button>
+    </div>
+
+    <div class="hero-images">
+      <img src="https://cdn.prod.website-files.com/635e632477408d12d1811a64/674d572245ad65df9fc4523c_Cyber-Monday.webp">
+      <img src="https://whatismyipaddress.com/wp-content/uploads/W230.jpg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVyK0ePCOIQUikBL3hsvhvhwxBJp-iMxlk1Q&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkOA9ybpsLDQiAcL3fSB8CWkhcvcYc1KL7sg&s">
+    </div>
+  </div>
+
+  <h3 style="text-align:center; margin-top:40px;">Common Scam Types</h3>
+  <div class="scam-carousel">
+
+    <div class="scam-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9DHuGsMAhgpP9wVhW3rXt_KLzxr9_eFsASA&s">
+      <div class="info">
+        <h4>Email Phishing</h4>
+        <p>Fake emails pretending to be official.</p>
+      </div>
+    </div>
+
+    <div class="scam-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh8PDON9k-3VWFD6MCE9HN22wxkfenDSIY8w&s">
+      <div class="info">
+        <h4>SMS Scam</h4>
+        <p>Fake messages asking for info.</p>
+      </div>
+    </div>
+
+    <div class="scam-card">
+      <img src="https://decripto.org/wp-content/uploads/2025/03/9d3406ae-7e1c-456f-a11c-bfb3f053a1af-768x439.webp">
+      <div class="info">
+        <h4>Social Media Scam</h4>
+        <p>Fake posts or offers.</p>
+      </div>
+    </div>
+
+    <div class="scam-card">
+      <img src="https://media.istockphoto.com/id/1314836641/vector/3d-isometric-flat-vector-conceptual-illustration-of-internet-phishing-scams.jpg?s=612x612&w=0&k=20&c=pXNN37gG92p6PVcXToJhHCzDJYernMKlb6ptGN1AA3M=">
+      <div class="info">
+        <h4>Fake Website</h4>
+        <p>Websites made to steal info.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="chat-container glow">
+    <h3>SyberShield Assistant</h3>
+    <textarea id="chatMsg" placeholder="Paste message or text..."></textarea>
+    <input type="file">
+    <button onclick="scanMessage()">Scan for Threat</button>
+    <div class="chat-response" id="chatResp"></div>
+  </div>
+
+</section>
+
+<!-- LEARN -->
+<section class="screen" id="learn">
+
+<div class="glow-box">
+<h2>Learn About Scams</h2>
+<p>Over 80% of scams succeed due to lack of awareness.</p>
+
+<div class="learn-grid">
+
+<div class="learn-card">
+<img src="https://media.istockphoto.com/id/1314836641/vector/3d-isometric-flat-vector-conceptual-illustration-of-internet-phishing-scams.jpg?s=612x612&w=0&k=20&c=pXNN37gG92p6PVcXToJhHCzDJYernMKlb6ptGN1AA3M=">
+<h3>Email Phishing</h3>
+<p>Email Phishing:
+Email phishing is a scam where fraudsters send fake emails pretending to be trusted organizations to steal sensitive information. These emails often create urgency, asking you to click links or download attachments. The links usually lead to fake websites that capture your login details or banking information. Poor grammar, unknown senders, and suspicious links are common warning signs. Always verify the sender and avoid clicking on unknown links.</p>
+</div>
+
+<div class="learn-card">
+<img src="https://wpblogassets.paytm.com/paytmblog/uploads/2026/03/image-2026-03-10T162155.009.jpg">
+<h3>SMS Scam</h3>
+<p>SMS & Texting Scams (Smishing):
+Smishing involves scam messages sent via SMS or apps like WhatsApp to trick users into sharing personal or financial details. These messages may claim issues with your bank account, deliveries, or prizes. They often include malicious links or request OTPs. Unknown numbers and urgent language are key red flags. Never share OTPs or click on suspicious links..</p>
+</div>
+
+<div class="learn-card">
+<img src="https://api.army.mil/e2/c/images/2023/02/21/c721793f/original.jpg">
+<h3>Social Media Scam</h3>
+<p>Social Media Scams:
+Social media scams occur on platforms like Instagram and Facebook where scammers create fake profiles or hack accounts. They may offer fake giveaways, jobs, or investment opportunities to lure victims. Often, they ask for money or personal details. Be cautious of offers that seem too good to be true. Always verify accounts before trusting them.f</p>
+</div>
+
+<div class="learn-card">
+<img src="https://www.neuralt.com/hubfs/Emerging-Phone-Scams-Trend-What-You-Need-To-Know-1.jpg">
+<h3>Fake Website</h3>
+<p>Fake Website Scams:
+Fake website scams involve fraudulent sites designed to look like legitimate ones to steal your personal or financial information. These websites often mimic banks, login pages, or popular services and trick users into entering sensitive details like passwords or card numbers. They may have slight spelling changes in the URL or lack proper security (no HTTPS). Users are usually redirected through phishing emails or messages. Always check the website address carefully and ensure it is authentic before entering any information.</p>
+</div>
+
+</div>
+
+<button onclick="showScreen('home')">Back</button>
+</div>
+
+</section>
+
+<!-- TRAIN -->
+<section class="screen" id="train">
+
+<div class="train-card glow">
+<h2>Train Simulator</h2>
+
+<p id="progress"></p>
+<p id="score"></p>
+
+<p id="trainMessage"></p>
+
+<button onclick="trainAnswer(true)">⚠ Phishing</button>
+<button onclick="trainAnswer(false)">✅ Safe</button>
+
+<p id="trainResult"></p>
+<p id="trainExplain"></p>
+
+<button onclick="nextTrain()">Next</button>
+<button onclick="showScreen('home')">Back</button>
+</div>
+
+</section>
+
+<footer>
+&copy; 2026 SyberShield AI
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

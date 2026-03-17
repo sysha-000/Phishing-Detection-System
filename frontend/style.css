@@ -1,0 +1,120 @@
+*{margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif;}
+
+body{background:#f8f8f8; color:#111;}
+
+header{
+  padding:20px 40px;
+  background:#020617;
+  display:flex;
+  justify-content:space-between;
+  color:#38bdf8;
+}
+
+nav button{
+  margin-left:10px;
+  padding:10px;
+  background:#020617;
+  border:1px solid #38bdf8;
+  color:#38bdf8;
+}
+
+/* SCREEN FIX */
+.screen{display:none;}
+.screen.active{display:block; padding:60px 80px;}
+
+/* HERO */
+/* HERO FIX */
+.hero{
+  height:450px;
+  position:relative;
+  overflow:hidden;   /* VERY IMPORTANT */
+  margin-bottom:60px;
+}
+
+.hero-images{
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+}
+
+.hero-images img{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transition:opacity 1s;
+  z-index:0;   /* keep background */
+}
+
+.hero-content{
+  position:relative;
+  z-index:1;   /* keep text above images */
+  text-align:center;
+  color:white;
+  padding-top:150px;
+}
+
+/* SCAM */
+.scam-carousel{display:flex; gap:20px; overflow-x:auto;}
+.scam-card{min-width:220px; background:white; border-radius:10px;}
+.scam-card img{width:100%; height:150px; object-fit:cover;}
+
+/* CHAT */
+.chat-container{
+  max-width:600px;
+  margin:40px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+}
+.chat-container textarea{
+  width:100%;
+  height:120px;
+  margin-bottom:10px;
+}
+
+/* LEARN */
+.learn-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.learn-card{background:white; padding:15px;}
+.learn-card img{width:100%; height:150px; object-fit:cover;}
+
+/* TRAIN */
+.train-card{
+  max-width:600px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+}
+#trainMessage{
+  background:#f9f9f9;
+  padding:20px;
+  margin:20px 0;
+  border-left:5px solid #ff4d6d;
+}
+
+/* RESULT */
+.correct{color:green;}
+.wrong{color:red;}
+
+/* GLOW EFFECT */
+.glow, .glow-box{
+  position:relative;
+}
+.glow::before, .glow-box::before{
+  content:'';
+  position:absolute;
+  top:-2px; left:-2px; right:-2px; bottom:-2px;
+  background:linear-gradient(45deg,#ff4d6d,transparent,#ff4d6d);
+  border-radius:15px;
+  z-index:-1;
+  filter:blur(10px);
+}
